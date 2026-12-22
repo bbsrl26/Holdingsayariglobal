@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,6 +30,8 @@
             font-weight: 300;
             overflow-x: hidden;
         }
+
+        section { padding: 100px 0; }
 
         .container { max-width: 1200px; margin: 0 auto; padding: 0 25px; }
 
@@ -83,6 +86,7 @@
             align-items: center;
             margin-bottom: 120px;
         }
+        .project-row:last-child { margin-bottom: 0; }
         .project-row.reverse { direction: rtl; }
         .project-row.reverse .project-text { direction: ltr; }
 
@@ -146,6 +150,7 @@
 
         @media (max-width: 768px) {
             .project-row { grid-template-columns: 1fr; gap: 40px; }
+            .project-row.reverse { direction: ltr; }
             .hero-title { font-size: 2.8rem; }
             .nav-links { display: none; }
         }
@@ -218,30 +223,29 @@
                     <p style="color: var(--text-muted); font-size: 1.1rem;">Building the backbone of African commerce. We secure refinery distribution channels and logistics infrastructure to empower regional energy stability.</p>
                 </div>
             </div>
+
+            <div class="project-row reverse">
+                <div class="project-img-box">
+                    <div class="illustration-box">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1000&auto=format&fit=crop" alt="Digital Trust Services">
+                    </div>
+                </div>
+                <div class="project-text">
+                    <h3 style="font-size: 2.2rem; margin-bottom: 20px;" class="gold-text">
+                        Digital Trust Services
+                    </h3>
+                    <p style="color: var(--text-muted); font-size: 1.1rem;">
+                        Sayari Global Holding introduces a new trust infrastructure for global markets.
+                        Through advanced content normalization, cryptographic hashing and Ethereum notarization,
+                        we provide immutable proof of authenticity for documents, contracts and digital assets.
+                        <br><br>
+                        Our flagship solution, <strong>Sayari Document Ledger</strong>, delivers enterprise-grade
+                        document certification and blockchain notarization, enabling secure verification across
+                        borders and industries.
+                    </p>
+                </div>
+            </div>
         </div>
-        
-        <div class="project-row reverse">
-    <div class="project-img-box">
-        <div class="illustration-box">
-            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1000&auto=format&fit=crop" 
-                 alt="Digital Trust Services">
-        </div>
-    </div>
-    <div class="project-text">
-        <h3 style="font-size: 2.2rem; margin-bottom: 20px;" class="gold-text">
-            Digital Trust Services
-        </h3>
-        <p style="color: var(--text-muted); font-size: 1.1rem;">
-            Sayari Global Holding introduces a new trust infrastructure for global markets.
-            Through advanced content normalization, cryptographic hashing and Ethereum notarization,
-            we provide immutable proof of authenticity for documents, contracts and digital assets.
-            <br><br>
-            Our flagship solution, <strong>Sayari Document Ledger</strong>, delivers enterprise‑grade
-            document certification and blockchain notarization, enabling secure verification across
-            borders and industries.
-        </p>
-    </div>
-  </div>
     </section>
 
     <section id="ecosystem">
@@ -251,48 +255,48 @@
                 <h2 style="font-size: 2.5rem;">The Sayari Ecosystem</h2>
             </div>
             <div class="assets-grid">
-                <a href="https://planetsayari.com" target="_blank" class="asset-card">
+                <a href="https://planetsayari.com" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Sayarifin Global LTD</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">Kenya / Africa</p>
                     </div>
                 </a>
-                <a href="https://assetgenesisdao.xyz" target="_blank" class="asset-card">
+                <a href="https://assetgenesisdao.xyz" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Asset Genesis DAO</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">Decentralized Autonomous Organization</p>
                     </div>
                 </a>
-                <a href="https://trading.siegfriedasset.co.uk" target="_blank" class="asset-card">
+                <a href="https://trading.siegfriedasset.co.uk" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Siegfried Asset Management</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">London / UK</p>
                     </div>
                 </a>
-                <a href="https://trading.siegfriedasset.co.uk" target="_blank" class="asset-card">
+                <a href="https://trading.siegfriedasset.co.uk" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Petra Energy Nigeria Limited</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">Port Harcourt / Ng</p>
                     </div>
                 </a>
-                <a href="https://bank.sayariglobalholding.site" target="_blank" class="asset-card">
+                <a href="https://bank.sayariglobalholding.site" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Sayari Global Bank</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">Zurich / CH</p>
                     </div>
                 </a>
-                <a href="https://trading.siegfriedasset.co.uk" target="_blank" class="asset-card">
+                <a href="https://trading.siegfriedasset.co.uk" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
-                        <h3 style="font-size: 1.3rem;">Hope for Caribbean </h3>
+                        <h3 style="font-size: 1.3rem;">Hope for Caribbean</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">Port Louis / MU</p>
                     </div>
                 </a>
-                <a href="https://factory.documentledger.sayariglobalholding.site" target="_blank" class="asset-card">
+                <a href="https://factory.documentledger.sayariglobalholding.site" target="_blank" rel="noopener noreferrer" class="asset-card">
                     <div class="asset-content">
                         <h3 style="font-size: 1.3rem;">Sayari Document Ledger</h3>
                         <p style="color: var(--primary-gold); font-size: 0.7rem; margin-top: 5px;">
-                        Blockchain Notarization Platform
-                       </p>
+                            Blockchain Notarization Platform
+                        </p>
                     </div>
                 </a>
             </div>
@@ -326,7 +330,7 @@
         </div>
     </section>
 
-    <footer class="footer">
+    <footer id="contact" class="footer">
         <div class="container">
             <a href="#" class="logo">SAYARI <span>Global Holding</span></a>
             <div class="legal-notice">
